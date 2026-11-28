@@ -1,7 +1,7 @@
 /* Журнал синхронизаций. Собирается автоматически, руками не править. */
 window.DASHBOARD_RUNS = {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T07:48:49Z",
+  "updatedAt": "2026-11-28T20:09:23Z",
   "integrations": [
     {
       "id": "amazon-economics",
@@ -12,6 +12,85 @@ window.DASHBOARD_RUNS = {
     }
   ],
   "runs": [
+    {
+      "id": "46183563423",
+      "integration": "amazon-economics",
+      "trigger": "schedule",
+      "status": "success",
+      "startedAt": "2026-11-28T19:54:15Z",
+      "finishedAt": "2026-11-28T20:09:23Z",
+      "durationSec": 908,
+      "period": {
+        "from": "2026-01-01",
+        "to": "2026-11-27"
+      },
+      "coverage": {
+        "expectedDays": 331,
+        "coveredDays": 331,
+        "percent": 100.0,
+        "rows": 2979,
+        "feeRows": 17316,
+        "productRows": 29088
+      },
+      "steps": [
+        {
+          "name": "Выгрузка экономики из Amazon",
+          "status": "success",
+          "durationSec": 96,
+          "detail": "200 586 строк, 117 МБ"
+        },
+        {
+          "name": "Сборка данных дашборда",
+          "status": "success",
+          "durationSec": 36,
+          "detail": "7,7 МБ"
+        },
+        {
+          "name": "База знаний в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "8,2 МБ"
+        },
+        {
+          "name": "Данные маржи в payload",
+          "status": "success",
+          "durationSec": 30,
+          "detail": "9,8 МБ"
+        },
+        {
+          "name": "Поисковые запросы в payload",
+          "status": "success",
+          "durationSec": 119,
+          "detail": "10,2 МБ"
+        },
+        {
+          "name": "Данные по запасам FBA",
+          "status": "success",
+          "durationSec": 611,
+          "detail": "позиций 27, единиц за порогом 997"
+        },
+        {
+          "name": "Запасы в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "10,2 МБ"
+        },
+        {
+          "name": "Страны доставки в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "2026-01-01..2026-10-31, стран 6, 12 240 шт"
+        },
+        {
+          "name": "Шифрование файла данных",
+          "status": "success",
+          "durationSec": 2,
+          "detail": "1 657 КБ"
+        }
+      ],
+      "error": null,
+      "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/46183563423"
+    },
     {
       "id": "46121788954",
       "integration": "amazon-economics",
@@ -15694,75 +15773,6 @@ window.DASHBOARD_RUNS = {
       ],
       "error": null,
       "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/31971864665"
-    },
-    {
-      "id": "31956920976",
-      "integration": "amazon-economics",
-      "trigger": "schedule",
-      "status": "failed",
-      "startedAt": "2026-08-16T15:52:02Z",
-      "finishedAt": "2026-08-16T15:56:47Z",
-      "durationSec": 285,
-      "period": {
-        "from": "2026-01-01",
-        "to": "2026-08-15"
-      },
-      "coverage": null,
-      "steps": [
-        {
-          "name": "Выгрузка экономики из Amazon",
-          "status": "failed",
-          "durationSec": 280,
-          "detail": "Response status code does not indicate success: 429 ()."
-        },
-        {
-          "name": "Сборка данных дашборда",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "База знаний в payload",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "Данные маржи в payload",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "Поисковые запросы в payload",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "Данные по запасам FBA",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "Запасы в payload",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        },
-        {
-          "name": "Шифрование файла данных",
-          "status": "skipped",
-          "durationSec": 0,
-          "detail": "Пропущен: прогон остановлен на предыдущем шаге"
-        }
-      ],
-      "error": {
-        "type": "Выгрузка Data Kiosk",
-        "message": "Response status code does not indicate success: 429 ()."
-      },
-      "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/31956920976"
     }
   ]
 };
