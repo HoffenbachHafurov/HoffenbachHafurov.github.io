@@ -1,7 +1,7 @@
 /* Журнал синхронизаций. Собирается автоматически, руками не править. */
 window.DASHBOARD_RUNS = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T19:12:13Z",
+  "updatedAt": "2026-12-24T06:24:34Z",
   "integrations": [
     {
       "id": "amazon-economics",
@@ -12,6 +12,85 @@ window.DASHBOARD_RUNS = {
     }
   ],
   "runs": [
+    {
+      "id": "51521575830",
+      "integration": "amazon-economics",
+      "trigger": "schedule",
+      "status": "success",
+      "startedAt": "2026-12-24T05:53:46Z",
+      "finishedAt": "2026-12-24T06:24:34Z",
+      "durationSec": 1848,
+      "period": {
+        "from": "2026-01-01",
+        "to": "2026-12-23"
+      },
+      "coverage": {
+        "expectedDays": 357,
+        "coveredDays": 357,
+        "percent": 100.0,
+        "rows": 2856,
+        "feeRows": 17963,
+        "productRows": 29276
+      },
+      "steps": [
+        {
+          "name": "Выгрузка экономики из Amazon",
+          "status": "success",
+          "durationSec": 95,
+          "detail": "200 991 строк, 118 МБ"
+        },
+        {
+          "name": "Сборка данных дашборда",
+          "status": "success",
+          "durationSec": 29,
+          "detail": "7,8 МБ"
+        },
+        {
+          "name": "База знаний в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "8,2 МБ"
+        },
+        {
+          "name": "Данные маржи в payload",
+          "status": "success",
+          "durationSec": 26,
+          "detail": "9,8 МБ"
+        },
+        {
+          "name": "Поисковые запросы в payload",
+          "status": "success",
+          "durationSec": 131,
+          "detail": "10,2 МБ"
+        },
+        {
+          "name": "Данные по запасам FBA",
+          "status": "success",
+          "durationSec": 1548,
+          "detail": "позиций 29, единиц за порогом 2709"
+        },
+        {
+          "name": "Запасы в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "10,2 МБ"
+        },
+        {
+          "name": "Страны доставки в payload",
+          "status": "success",
+          "durationSec": 0,
+          "detail": "2026-01-01..2026-10-31, стран 6, 12 240 шт"
+        },
+        {
+          "name": "Шифрование файла данных",
+          "status": "success",
+          "durationSec": 1,
+          "detail": "1 651 КБ"
+        }
+      ],
+      "error": null,
+      "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/51521575830"
+    },
     {
       "id": "51412436011",
       "integration": "amazon-economics",
@@ -15732,85 +15811,6 @@ window.DASHBOARD_RUNS = {
       ],
       "error": null,
       "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/34251747736"
-    },
-    {
-      "id": "34186876903",
-      "integration": "amazon-economics",
-      "trigger": "schedule",
-      "status": "success",
-      "startedAt": "2026-09-08T04:24:30Z",
-      "finishedAt": "2026-09-08T04:52:03Z",
-      "durationSec": 1653,
-      "period": {
-        "from": "2026-01-01",
-        "to": "2026-09-07"
-      },
-      "coverage": {
-        "expectedDays": 250,
-        "coveredDays": 250,
-        "percent": 100.0,
-        "rows": 2750,
-        "feeRows": 13228,
-        "productRows": 23643
-      },
-      "steps": [
-        {
-          "name": "Выгрузка экономики из Amazon",
-          "status": "success",
-          "durationSec": 734,
-          "detail": "159 750 строк, 91 МБ"
-        },
-        {
-          "name": "Сборка данных дашборда",
-          "status": "success",
-          "durationSec": 42,
-          "detail": "6,3 МБ"
-        },
-        {
-          "name": "База знаний в payload",
-          "status": "success",
-          "durationSec": 0,
-          "detail": "6,7 МБ"
-        },
-        {
-          "name": "Данные маржи в payload",
-          "status": "success",
-          "durationSec": 39,
-          "detail": "8,0 МБ"
-        },
-        {
-          "name": "Поисковые запросы в payload",
-          "status": "failed",
-          "durationSec": 22,
-          "detail": "Отчёт B072PPT9V3 B0DMTJXH9W B0854MW97N B07JZCWJMW B07PPXKJPQ B0DJ1DGY6J B0F63Q4BLX B0933B1NKB B0DMTMHVK4 B0FVG9MZR8 B0DNT4FNZ9 B0933F6ZWD B08NCRRM6M B0FNX21TZF B0F79C4Y9C B0GGJ6VRCQ B0DNTPCLRN B0933DBFMS за 2026-08-30..2026-09-05 завершился со статусом FATAL"
-        },
-        {
-          "name": "Данные по запасам FBA",
-          "status": "success",
-          "durationSec": 796,
-          "detail": "позиций 25, единиц за порогом 1226"
-        },
-        {
-          "name": "Запасы в payload",
-          "status": "success",
-          "durationSec": 0,
-          "detail": "8,0 МБ"
-        },
-        {
-          "name": "Страны доставки в payload",
-          "status": "success",
-          "durationSec": 1,
-          "detail": "2026-01-01..2026-07-01, стран 6, 6 076 шт"
-        },
-        {
-          "name": "Шифрование файла данных",
-          "status": "success",
-          "durationSec": 2,
-          "detail": "1 322 КБ"
-        }
-      ],
-      "error": null,
-      "runUrl": "https://github.com/HoffenbachHafurov/amazon-sp-api-integration/actions/runs/34186876903"
     }
   ]
 };
